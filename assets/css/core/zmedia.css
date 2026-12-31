@@ -141,6 +141,25 @@
         column-gap: unset;
         row-gap: unset;
     }
+    /* Match the spacing between stacked photos and adjacent exhibits. */
+    .post-content {
+        --figure-gap-wide: var(--figure-gap);
+    }
+
+    .post-content > :is(.exhibit-two-cl, .exhibit-two-cl-2rw, .exhibit-two-cl-vh) {
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: var(--figure-gap);
+    }
+
+    .post-content .exhibit-two-cl-2rw > figure {
+        justify-self: stretch;
+    }
+
+    .post-content :is(figure.wide, .exhibit-two-cl, .exhibit-two-cl-2rw, .exhibit-two-cl-vh) img {
+        display: block;
+        margin: 0;
+    }
+
     .one,
     .two,
     .three {

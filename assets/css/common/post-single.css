@@ -490,6 +490,18 @@ img.in-text {
     max-width: 80rem;
 }
 
+/* Keep the two-cl grid and its mobile stacking, but let landscape pairs
+   fill the page. At 768px and below the theme pads each figure itself. */
+.exhibit-two-cl.landscape {
+    max-width: none;
+}
+
+@media screen and (min-width: 769px) {
+    .exhibit-two-cl.landscape {
+        padding-inline: var(--gap);
+    }
+}
+
 .exhibit-three-cl {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
